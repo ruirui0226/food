@@ -1,0 +1,10 @@
+{
+  "name": "Remix Made by Me",
+  "description": "A private culinary app turning online inspiration into hands-on creations, reducing screen time, and building personal recipe libraries.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
